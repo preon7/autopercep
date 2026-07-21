@@ -8,6 +8,10 @@
 - tensorboard
 
 ### Training data
+Download the data and trained model here: 
+
+[figshare link](https://doi.org/10.6084/m9.figshare.33047198)
+
 Unzip all subfolders for training to a folder, e.g.
 
 - train/
